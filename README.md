@@ -6,11 +6,13 @@ An unofficial, free fan translation of **Super Robot Wars L** for Nintendo DS, p
 
 **AI-assisted project:** This project makes use of artificial intelligence (AI) in translation, editorial and terminology review, ROM hacking, and tool development. The use of AI is disclosed for transparency. The translation remains under review, and community testing and feedback help identify and correct errors.
 
+The **SRWL_0.9.2_EN_ES_Vocal.zip** release package contains the standalone offline HTML patcher, both README files, the optional music converter and the 20-theme BGM catalog. No game ROM or music files are included: you must provide your own clean Japanese game dump and any custom tracks.
+
 **Important — Browser compatibility:** Use an up-to-date **Google Chrome or Microsoft Edge** on PC or Android. Some browsers, including Brave, may fail during patching or MP3 decoding. Extract the release ZIP before opening the HTML patcher in your browser. Keep the tab open during processing; reduce the number or length of tracks or use a computer if your device runs out of memory.
 
-**Current version:** 0.9.1 (English / Latin American Spanish) — [Release](https://github.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/releases/tag/v0.9.1)  
-**Internal build:** P55  
-**Previous public version:** 0.9.0  
+**Current version:** 0.9.2 (English / Latin American Spanish) — [Project releases](https://github.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/releases)  
+**Internal build:** P57  
+**Previous public version:** 0.9.1  
 **Status:** Public beta; further gameplay and visual testing is ongoing.  
 **Supported edition:** Original Japanese Nintendo DS release  
 **Game translation:** English or Latin American Spanish (story and combat dialogue)  
@@ -31,7 +33,15 @@ An unofficial, free fan translation of **Super Robot Wars L** for Nintendo DS, p
 - Expanded and reviewed names and descriptions, with shorter forms retained where display space requires them.
 - One offline bilingual patcher with optional custom music and independent game/patcher language selection. Files are processed locally; no upload is required.
 
-## What's new since 0.9.0
+## What's new in 0.9.2
+
+- P56 redrew 35 Spirit command graphics, eight event graphics and 34 battle labels using a native pixel-lettering method with no antialiasing. Spirit graphics were confirmed visually by the project coordinator and remain unchanged in P57.
+- P57 located and revised a second collection of battle labels actually used during combat. It redrew or repaired 77 labels across both collections, including those for barriers, armor and status effects.
+- Fixed the Support Attack and Support Defense graphics in the lower screen by using `SUP ATK` and `SUP DEF` within their original 56-pixel cells. Restored an arrow overwritten by the earlier graphics. Checked all 24 associated sprite pattern variants.
+- Redrew Laplace Wall with its full name, and Critical within the original mapped tile area while retaining its animation and green palette. Improved agreement between the labels and the existing English skill names; abbreviations are used only where space requires them.
+- No changes to story dialogue, battle dialogue, game engine or the custom-music system compared with 0.9.1. The original Japanese music-only option remains unchanged.
+
+## Improvements introduced in 0.9.1
 
 - Added the Latin American Spanish translation of story and combat dialogue while retaining the English gameplay interface.
 - Reviewed the English script directly against Japanese, including corrections to omitted information, mistranslations, speaker intent, relationships, tactical instructions, character-specific speech and terminology. Preserved dynamic controls and original dialogue structure.
@@ -51,7 +61,7 @@ Compared with the previous English development base (**0.9.0, ASCII P13**), the 
 | Combat | 1,592 | 23,564 | 6.76% |
 | **Total** | **3,657** | **50,241** | **7.28%** |
 
-Each entry is counted once, not once per edit. The count comes from comparing the final approved English master entries with their P13 counterparts using the build's text normalization, plus the integrated P53 corrections in the four remaining banks. One story proposal that produced identical text was excluded. P54 closed the Spanish script without changing English, and P55 adds graphical changes only. The inventory denominator includes non-translatable entries; the figures are not an error rate or a count of all earlier fixes. Interface, graphics, engine changes and the new Spanish translation are excluded from these figures.
+Each entry is counted once, not once per edit. The count comes from comparing the final approved English master entries with their P13 counterparts using the build's text normalization, plus the integrated P53 corrections in the four remaining banks. One story proposal that produced identical text was excluded. P54 closed the Spanish script without changing English, and P55–P57 add graphical changes only. The inventory denominator includes non-translatable entries; the figures are not an error rate or a count of all earlier fixes. Interface, graphics, engine changes and the new Spanish translation are excluded from these figures.
 
 The revision restores context and meaning rather than simply replacing wording: it distinguishes intentions from completed actions in battle cries, recovers omitted subjects and instructions, improves natural speech, and retains each character's tone. Some English proposals still exceed the available text space and remain documented for future review rather than being forced into the game.
 
@@ -70,14 +80,14 @@ All **26,677 story boxes** and the **23,564-entry combat inventory** have been a
 ## Installation
 
 1. **Back up** the original Japanese `.nds` file and any existing `.sav` file.
-2. Extract the patcher ZIP into a folder and open `Super_Robot_Wars_L_0.9.1_ES_EN_Vocal.html` in a compatible browser.
+2. Extract the patcher ZIP into a folder and open `Super_Robot_Wars_L_0.9.2_ES_EN_Vocal.html` in a compatible browser.
 3. Select your **clean, unmodified Japanese Super Robot Wars L ROM** (`.nds`). Do not select a ZIP archive or a previously patched ROM.
-4. Choose **English (0.9.1)** or **Español latinoamericano (0.9.1)** under **Game language**. The top language selector changes only the patcher's interface.
+4. Choose **English (0.9.2)** or **Español latinoamericano (0.9.2)** under **Game language**. The top language selector changes only the patcher's interface.
 5. Leave the music selection empty to retain the original soundtrack, or configure custom songs as described below.
 6. Press **Build patched ROM**, then **Download patched ROM** when processing finishes. Open the generated file in a compatible emulator or on your own hardware.
 7. To continue an existing save, use a backup copy; match the `.nds` and `.sav` base filenames if your emulator or flashcart requires it.
 
-**Important:** Every patcher is cumulative. Always start from the original Japanese ROM. **Never apply it over 0.9.0, P13, P54, P55, or any other patched version.** The patcher verifies the clean Japanese input and never overwrites it.
+**Important:** Every patcher is cumulative. Always start from the original Japanese ROM. **Never apply it over 0.9.0, P13, P54–P57, or any other patched version.** The patcher verifies the clean Japanese input and never overwrites it.
 
 ### Required ROM
 
@@ -90,27 +100,27 @@ All **26,677 story boxes** and the **23,564-entry combat inventory** have been a
 
 The filename may differ, but the ROM contents must match the verified source.
 
-### Expected 0.9.1 results (original music)
+### Expected 0.9.2 results (original music)
 
 | Property | English edition | Latin American Spanish edition |
 | --- | --- | --- |
-| Suggested filename | `Super_Robot_Wars_L_EN_0.9.1.nds` | `Super_Robot_Wars_L_ES_0.9.1.nds` |
+| Suggested filename | `Super_Robot_Wars_L_EN_0.9.2.nds` | `Super_Robot_Wars_L_ES_0.9.2.nds` |
 | Size | 128 MiB | 128 MiB |
-| SHA-256 | `0a573ec6481c6f180c7ee9d7b89c0ecf6712a49d85156b16a620acf72d67e84a` | `cc034759e8bcd7fddf4dce1579f840e588aac4df1c10f156793c8450d7fc2936` |
+| SHA-256 | `e499c4489b267fa98875509d2fe136d89dab023ad8f81e1c0ab83d80fb7e0d91` | `331120493a9c82002de850f5f59dc18cb3a77ef1714da574103210b0b0d0f734` |
 
-These hashes apply only to the builds with original music. Custom music changes the output hash and may increase the ROM size. The Japanese music-only option does not include the translations or P55 palette changes.
+These hashes apply only to the builds with original music. Custom music changes the output hash and may increase the ROM size. The Japanese music-only option does not include the translations or P55–P57 graphical changes.
 
 ## Optional vocal and custom music
 
-Replace up to **20 supported themes** with your own vocal or instrumental tracks. Unselected themes remain original. The option is independent of the translation language; select the original Japanese edition if you only want custom music. No music pack is included or required. See the [20-theme BGM catalog](BGM_CATALOG.md) in this repository for song names and IDs.
+Replace up to **20 supported themes** with your own vocal or instrumental tracks. Unselected themes remain original. The option is independent of the translation language; select the original Japanese edition if you only want custom music. No music pack is included or required. See the [20-theme BGM catalog](BGM_CATALOG.md) included in this package for song names and IDs.
 
 ### Release ZIP and optional tools
 
-- [Download v0.9.1 ZIP](https://github.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/releases/download/v0.9.1/SRWL_0.9.1_EN_ES_P55_Vocal.zip) — contains **only** `Super_Robot_Wars_L_0.9.1_ES_EN_Vocal.html`, the offline translation and music patcher.
-- [SRWL_Music_Converter_P4.html](SRWL_Music_Converter_P4.html) — separate, optional offline converter for preparing reusable tracks or music ZIPs; **not included in the release ZIP**.
+- **SRWL_0.9.2_EN_ES_Vocal.zip** — complete 0.9.2 package: `Super_Robot_Wars_L_0.9.2_ES_EN_Vocal.html`, English and Spanish documentation, the optional converter and the catalog.
+- [SRWL_Music_Converter_P4.html](SRWL_Music_Converter_P4.html) — included optional offline converter for preparing reusable tracks or music ZIPs.
 - [BGM_CATALOG.md](BGM_CATALOG.md) — list of the 20 supported themes and IDs.
 
-Download the optional converter separately from this repository if needed. Both HTML tools process files locally, without uploading your ROM or songs.
+The converter is included in the package. Both HTML tools process files locally, without uploading your ROM or songs.
 
 ### Method 1: add music directly in the patcher
 
@@ -121,7 +131,7 @@ Download the optional converter separately from this repository if needed. Both 
 
 ### Alternative: prepare a reusable music ZIP
 
-1. Download [SRWL_Music_Converter_P4.html](SRWL_Music_Converter_P4.html) separately from the repository, open it in a compatible browser and choose your MP3 or WAV files.
+1. Open the included [SRWL_Music_Converter_P4.html](SRWL_Music_Converter_P4.html) in a compatible browser and choose your MP3 or WAV files.
 2. Select **KBGM** (recommended, preserves stereo), KBGM mono to save space, or WAV (larger).
 3. Check each theme assignment, convert the songs and download `SRWL_Custom_Music.zip` (or individual files).
 4. In the L patcher, import the converter ZIP without extracting it, confirm the assignments and build the ROM. Do not assume a music ZIP prepared for K uses the same theme IDs.
@@ -141,15 +151,16 @@ Download the optional converter separately from this repository if needed. Both 
 - P52 reached the main menu, loaded the Chapter 37 save, entered Intermission and advanced to the following scenario in melonDS.
 - The project coordinator reported that custom music and the combined attack of Goh and Anna worked on P54. Other combination/support attacks and dynamic-name paths still require broader testing.
 - The P55 HTML build core reproduced both expected language outputs from the clean Japanese ROM. A diagnostic custom-music build passed in both languages, with all 107 non-SDAT FAT resources unchanged relative to the corresponding P55 build without music. Previously patched P54 input was rejected.
-- **0.9.1 release QA:** The published HTML's English and Spanish original-music rebuilds matched the documented SHA-256 values. A diagnostic single-track WAV rebuild in Spanish passed. The Workshop logo was repaired using the working asset from the K patcher, and the EN/ES interface rendered without JavaScript errors in Chromium.
-- P55 visual confirmation of the battle recolor and runtime music playback, a full playthrough of the new bilingual edition, additional route checks and real-hardware validation remain pending. Binary verification is not a substitute for gameplay testing.
+- **0.9.1 release QA:** The 0.9.1 HTML's English and Spanish original-music rebuilds matched the SHA-256 values published for that version. A diagnostic single-track WAV rebuild in Spanish passed. The Workshop logo was repaired using the working asset from the K patcher, and the EN/ES interface rendered without JavaScript errors in Chromium.
+- **0.9.2 QA:** P57 reconstructed both original-music language outputs with the expected SHA-256 hashes. Its graphics passed static tile-boundary checks, including 24 support-label patterns. In melonDS 1.1, the pre-final Critical-width adjustment build completed a Chapter 26 battle; the final build also loaded the same Chapter 26 save. Specific activation of Support Attack, Support Defense, Laplace Wall and Critical still needs visual confirmation.
+- A full playthrough of the bilingual edition, additional route checks, the visual result of the P55 palette recolor, further custom-music playback and real-hardware validation remain pending. Binary verification is not a substitute for gameplay testing.
 
 ## Known limitations and bug reports
 
 - Some short names, abilities and interface labels remain abbreviated to fit their display areas.
 - Dynamic names, long combat offsets, attack-unlock events, combination/support attacks and compressed dialogue require further visual testing. The final Spanish lines remain within their English reference layout, but this does not eliminate the original rendering limitations.
 - Some English improvements remain pending due to layout constraints; additional editorial and terminology reviews are welcome.
-- The P55 battle palette recolor is experimental; the actual Critical graphic must still be checked during combat.
+- The redrawn Critical, Laplace Wall and support labels still need direct visual confirmation during their specific combat events. The P55 palette recolor remains experimental.
 - Save states may not be compatible across builds. Keep backup copies of battery saves and do not overwrite your only working save.
 
 When reporting an issue, include the patch/build version, emulator or console, chapter, route, relevant pilots or units, and steps to reproduce it. A screenshot, short video, relevant battery save or crash dump can help. **Do not include ROM or BIOS files in bug reports.**

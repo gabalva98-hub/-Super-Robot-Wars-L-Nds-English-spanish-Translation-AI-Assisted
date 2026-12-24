@@ -6,11 +6,13 @@ Traducción de fans no oficial y gratuita de **Super Robot Wars L** para Nintend
 
 **Proyecto asistido por IA:** Este proyecto utiliza inteligencia artificial (IA) para la traducción, la revisión editorial y terminológica, la modificación de la ROM y el desarrollo de herramientas. Se informa de su uso por transparencia. La traducción continúa bajo revisión; las pruebas y los reportes de la comunidad ayudan a identificar y corregir errores.
 
+El paquete **SRWL_0.9.2_EN_ES_Vocal.zip** contiene el parcheador HTML autónomo, ambos README, el conversor musical opcional y el catálogo de los 20 temas. No se incluyen ROMs ni canciones: debes proporcionar tu propio volcado japonés original y las pistas que desees personalizar.
+
 **Importante — Compatibilidad con navegadores:** Usa una versión actualizada de **Google Chrome o Microsoft Edge** en PC o Android. Algunos navegadores, incluido Brave, pueden presentar problemas al parchear o decodificar MP3. Extrae el ZIP antes de abrir el parcheador HTML en el navegador. Mantén la pestaña abierta durante el procesamiento; si tu dispositivo se queda sin memoria, reduce las pistas o usa una computadora.
 
-**Versión actual:** 0.9.1 (inglés / español latinoamericano) — [Descarga](https://github.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/releases/tag/v0.9.1)  
-**Compilación interna:** P55  
-**Versión pública anterior:** 0.9.0  
+**Versión actual:** 0.9.2 (inglés / español latinoamericano) — [Publicaciones del proyecto](https://github.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/releases)  
+**Compilación interna:** P57  
+**Versión pública anterior:** 0.9.1  
 **Estado:** Beta pública; continúan las pruebas de jugabilidad y visuales.  
 **Edición compatible:** Lanzamiento japonés original para Nintendo DS  
 **Traducción del juego:** Inglés o español latinoamericano (historia y diálogos de combate)  
@@ -31,7 +33,15 @@ Traducción de fans no oficial y gratuita de **Super Robot Wars L** para Nintend
 - Nombres y descripciones ampliados y revisados, manteniendo formas abreviadas cuando el espacio de pantalla lo requiere.
 - Un solo parcheador bilingüe sin conexión, con música personalizada opcional y selección independiente del idioma del juego y de su interfaz. Tus archivos se procesan localmente, sin subirlos a un servidor.
 
-## Novedades desde la versión 0.9.0
+## Novedades de la versión 0.9.2
+
+- P56 redibujó 35 gráficos de comandos Spirit, ocho gráficos de eventos y 34 rótulos de combate con un método de letras dibujadas directamente en píxeles, sin suavizado. El coordinador del proyecto confirmó visualmente los Spirits, que permanecen intactos en P57.
+- P57 localizó y revisó una segunda colección de rótulos utilizada durante el combate. Redibujó o reparó 77 rótulos entre ambas colecciones, incluidas barreras, armaduras y efectos de estado.
+- Corrección de Support Attack y Support Defense de la pantalla inferior como `SUP ATK` y `SUP DEF`, dentro de sus celdas originales de 56 píxeles. Se restauró una flecha sobrescrita por los gráficos anteriores y se comprobaron las 24 variantes de patrones de sprites asociadas.
+- Redibujo de Laplace Wall con el nombre completo y de Critical dentro del área de tiles asignada, conservando su animación y paleta verde. Mayor coherencia entre los rótulos y los nombres ingleses de habilidades existentes; se usan abreviaturas cuando el espacio lo exige.
+- Sin cambios en los diálogos de historia y combate, el motor del juego ni el sistema de música personalizada respecto a 0.9.1. La opción japonesa con música personalizada se conserva intacta.
+
+## Mejoras introducidas en 0.9.1
 
 - Incorporación de la traducción de historia y combate al español latinoamericano, conservando la interfaz del juego en inglés.
 - Revisión de la traducción inglesa directamente frente al japonés: corrección de información omitida, interpretaciones erróneas, intenciones de los hablantes, relaciones, instrucciones tácticas, formas de hablar y terminología. Se preservaron los controles dinámicos y la estructura original de los diálogos.
@@ -51,7 +61,7 @@ En comparación con la base inglesa de desarrollo anterior (**0.9.0, ASCII P13**
 | Combate | 1.592 | 23.564 | 6,76 % |
 | **Total** | **3.657** | **50.241** | **7,28 %** |
 
-Cada intervención se cuenta una sola vez, aunque haya recibido varias modificaciones. El recuento se obtuvo comparando las entradas inglesas finales aprobadas con sus equivalentes en P13, utilizando la normalización de texto del constructor, y sumando las correcciones integradas en P53 en los cuatro bancos restantes. Se excluyó una propuesta de historia cuyo texto resultó idéntico tras la normalización. P54 cerró el guion español sin modificar el inglés y P55 añade únicamente cambios gráficos. El total del inventario incluye registros que no requieren traducción; estas cifras no representan una tasa de errores ni incluyen todas las correcciones de versiones anteriores. Tampoco incluyen cambios de interfaz, gráficos, motor ni la nueva traducción española.
+Cada intervención se cuenta una sola vez, aunque haya recibido varias modificaciones. El recuento se obtuvo comparando las entradas inglesas finales aprobadas con sus equivalentes en P13, utilizando la normalización de texto del constructor, y sumando las correcciones integradas en P53 en los cuatro bancos restantes. Se excluyó una propuesta de historia cuyo texto resultó idéntico tras la normalización. P54 cerró el guion español sin modificar el inglés y P55–P57 añaden únicamente cambios gráficos. El total del inventario incluye registros que no requieren traducción; estas cifras no representan una tasa de errores ni incluyen todas las correcciones de versiones anteriores. Tampoco incluyen cambios de interfaz, gráficos, motor ni la nueva traducción española.
 
 La revisión no se limita a cambiar palabras: distingue las intenciones de las acciones ya realizadas en las frases de combate, recupera sujetos e instrucciones omitidos, mejora la naturalidad y conserva la forma de hablar de cada personaje. Algunas propuestas inglesas todavía exceden el espacio disponible y quedaron documentadas para una futura revisión, en lugar de forzar su integración.
 
@@ -70,14 +80,14 @@ Se contabilizaron las **26.677 cajas de historia** y los **23.564 registros del 
 ## Instalación
 
 1. **Haz una copia de seguridad** de tu archivo `.nds` japonés original y de cualquier partida `.sav` existente.
-2. Extrae el ZIP del parcheador en una carpeta y abre `Super_Robot_Wars_L_0.9.1_ES_EN_Vocal.html` en un navegador compatible.
+2. Extrae el ZIP del parcheador en una carpeta y abre `Super_Robot_Wars_L_0.9.2_ES_EN_Vocal.html` en un navegador compatible.
 3. Selecciona tu **ROM japonesa original de Super Robot Wars L, sin modificar** (`.nds`). No selecciones un ZIP ni una ROM previamente parcheada.
-4. Elige **English (0.9.1)** o **Español latinoamericano (0.9.1)** en la selección del idioma del juego. El selector superior solo modifica el idioma del parcheador.
+4. Elige **English (0.9.2)** o **Español latinoamericano (0.9.2)** en la selección del idioma del juego. El selector superior solo modifica el idioma del parcheador.
 5. Deja vacía la selección de música para conservar la banda sonora original o configura tus canciones siguiendo el tutorial de abajo.
 6. Pulsa **Generar ROM parcheada** (o **Build patched ROM** en inglés) y descarga la ROM al finalizar. Abre el archivo generado en un emulador compatible o en tu propio hardware.
 7. Para continuar una partida existente, usa una copia de seguridad; si el emulador o flashcart lo requiere, haz coincidir el nombre base de los archivos `.nds` y `.sav`.
 
-**Importante:** Todos los parcheadores son acumulativos. Empieza siempre con la ROM japonesa original. **Nunca apliques el parche sobre 0.9.0, P13, P54, P55 ni ninguna otra versión previamente parcheada.** El parcheador verifica la ROM japonesa limpia y nunca sobrescribe el archivo de entrada.
+**Importante:** Todos los parcheadores son acumulativos. Empieza siempre con la ROM japonesa original. **Nunca apliques el parche sobre 0.9.0, P13, P54–P57 ni ninguna otra versión previamente parcheada.** El parcheador verifica la ROM japonesa limpia y nunca sobrescribe el archivo de entrada.
 
 ### ROM requerida
 
@@ -90,27 +100,27 @@ Se contabilizaron las **26.677 cajas de historia** y los **23.564 registros del 
 
 El nombre del archivo puede variar, pero su contenido debe coincidir con el volcado verificado.
 
-### Resultados esperados de 0.9.1 (música original)
+### Resultados esperados de 0.9.2 (música original)
 
 | Propiedad | Edición inglesa | Edición en español latinoamericano |
 | --- | --- | --- |
-| Nombre sugerido | `Super_Robot_Wars_L_EN_0.9.1.nds` | `Super_Robot_Wars_L_ES_0.9.1.nds` |
+| Nombre sugerido | `Super_Robot_Wars_L_EN_0.9.2.nds` | `Super_Robot_Wars_L_ES_0.9.2.nds` |
 | Tamaño | 128 MiB | 128 MiB |
-| SHA-256 | `0a573ec6481c6f180c7ee9d7b89c0ecf6712a49d85156b16a620acf72d67e84a` | `cc034759e8bcd7fddf4dce1579f840e588aac4df1c10f156793c8450d7fc2936` |
+| SHA-256 | `e499c4489b267fa98875509d2fe136d89dab023ad8f81e1c0ab83d80fb7e0d91` | `331120493a9c82002de850f5f59dc18cb3a77ef1714da574103210b0b0d0f734` |
 
-Estas sumas de verificación corresponden únicamente a las compilaciones con música original. La música personalizada cambia el hash y puede aumentar el tamaño de la ROM. La opción japonesa con música no incluye las traducciones ni los cambios de paletas de P55.
+Estas sumas de verificación corresponden únicamente a las compilaciones con música original. La música personalizada cambia el hash y puede aumentar el tamaño de la ROM. La opción japonesa con música no incluye las traducciones ni los cambios gráficos de P55–P57.
 
 ## Música vocal y personalizada opcional
 
-Puedes reemplazar hasta **20 temas compatibles** con tus propias pistas vocales o instrumentales. Los temas no seleccionados conservan su música original. La función es independiente del idioma de traducción; elige la edición japonesa si solo deseas música personalizada. No se incluye ni se requiere ningún paquete de canciones. Consulta el [catálogo de los 20 temas](BGM_CATALOG.md) de este repositorio para conocer las canciones y sus ID.
+Puedes reemplazar hasta **20 temas compatibles** con tus propias pistas vocales o instrumentales. Los temas no seleccionados conservan su música original. La función es independiente del idioma de traducción; elige la edición japonesa si solo deseas música personalizada. No se incluye ni se requiere ningún paquete de canciones. Consulta el [catálogo de los 20 temas](BGM_CATALOG.md) incluido en este paquete para conocer las canciones y sus ID.
 
 ### ZIP de publicación y herramientas opcionales
 
-- [Descargar ZIP v0.9.1](https://github.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/releases/download/v0.9.1/SRWL_0.9.1_EN_ES_P55_Vocal.zip) — contiene **solo** `Super_Robot_Wars_L_0.9.1_ES_EN_Vocal.html`, el parcheador de traducción y música sin conexión.
-- [SRWL_Music_Converter_P4.html](SRWL_Music_Converter_P4.html) — conversor independiente opcional para preparar pistas o ZIP reutilizables; **no está incluido en el ZIP del release**.
+- **SRWL_0.9.2_EN_ES_Vocal.zip** — paquete completo 0.9.2: `Super_Robot_Wars_L_0.9.2_ES_EN_Vocal.html`, documentación en inglés y español, conversor opcional y catálogo.
+- [SRWL_Music_Converter_P4.html](SRWL_Music_Converter_P4.html) — conversor opcional incluido para preparar pistas o ZIP reutilizables.
 - [BGM_CATALOG.md](BGM_CATALOG.md) — lista de los 20 temas compatibles y sus ID.
 
-Descarga el conversor por separado desde este repositorio si lo necesitas. Ambos HTML procesan los archivos localmente, sin subir la ROM ni las canciones.
+El conversor está incluido en el paquete. Ambos HTML procesan los archivos localmente, sin subir la ROM ni las canciones.
 
 ### Método 1: agregar música directamente en el parcheador
 
@@ -121,7 +131,7 @@ Descarga el conversor por separado desde este repositorio si lo necesitas. Ambos
 
 ### Alternativa: preparar un ZIP de música reutilizable
 
-1. Descarga [SRWL_Music_Converter_P4.html](SRWL_Music_Converter_P4.html) por separado desde el repositorio, ábrelo en un navegador compatible y selecciona tus archivos MP3 o WAV.
+1. Abre el [SRWL_Music_Converter_P4.html](SRWL_Music_Converter_P4.html) incluido en un navegador compatible y selecciona tus archivos MP3 o WAV.
 2. Elige **KBGM** (recomendado, conserva el estéreo), KBGM mono para ahorrar espacio o WAV (más grande).
 3. Revisa la asignación de cada tema, convierte las canciones y descarga `SRWL_Custom_Music.zip` (o los archivos individuales).
 4. En el parcheador de L, importa el ZIP del conversor sin descomprimirlo, confirma las asignaciones y genera la ROM. No des por hecho que un ZIP de música preparado para K usa los mismos IDs de temas.
@@ -141,15 +151,16 @@ Descarga el conversor por separado desde este repositorio si lo necesitas. Ambos
 - P52 llegó al menú principal, cargó una partida del capítulo 37, entró a Intermission y avanzó al escenario siguiente en melonDS.
 - El coordinador del proyecto informó que la música personalizada y el ataque combinado de Goh y Anna funcionaron en P54. Los demás ataques combinados/de apoyo y las rutas de nombres dinámicos requieren más pruebas.
 - El núcleo de construcción del HTML P55 reprodujo ambas salidas esperadas desde la ROM japonesa limpia. La construcción diagnóstica con música personalizada pasó en ambos idiomas, conservando los 107 recursos FAT ajenos a SDAT respecto a P55 sin música. Se confirmó el rechazo de P54 como entrada.
-- **Pruebas de la publicación 0.9.1:** Las ROM reconstruidas desde el HTML final, con música original, coincidieron con los SHA-256 documentados en inglés y español. La reconstrucción diagnóstica con una pista WAV en español fue satisfactoria. Se corrigió el logo de Workshop con el recurso funcional del parcheador de K y la interfaz EN/ES se mostró sin errores de JavaScript en Chromium.
-- Quedan pendientes la confirmación visual de la recoloración y la reproducción musical de P55, una partida completa de la nueva edición bilingüe, la comprobación de rutas adicionales y las pruebas en hardware real. La verificación binaria no sustituye las pruebas de jugabilidad.
+- **Pruebas de la publicación 0.9.1:** Las ROM reconstruidas desde el HTML de 0.9.1, con música original, coincidieron con los SHA-256 publicados para esa versión en inglés y español. La reconstrucción diagnóstica con una pista WAV en español fue satisfactoria. Se corrigió el logo de Workshop con el recurso funcional del parcheador de K y la interfaz EN/ES se mostró sin errores de JavaScript en Chromium.
+- **Pruebas de 0.9.2:** P57 reconstruyó ambas ediciones con música original y los SHA-256 esperados. Los gráficos pasaron las comprobaciones estáticas de límites de tiles, incluidas las 24 variantes de apoyo. En melonDS 1.1, la compilación previa al ajuste final del ancho de Critical completó un combate del capítulo 26; la compilación final también cargó esa misma partida. Aún falta confirmar visualmente las activaciones de Support Attack, Support Defense, Laplace Wall y Critical.
+- Quedan pendientes una partida completa de la edición bilingüe, rutas adicionales, la confirmación visual de la recoloración de P55, más pruebas de reproducción musical personalizada y la validación en hardware real. La verificación binaria no sustituye las pruebas de jugabilidad.
 
 ## Limitaciones conocidas y reportes de errores
 
 - Algunos nombres cortos, habilidades y etiquetas de interfaz siguen abreviados para ajustarse a sus áreas de visualización.
 - Los nombres dinámicos, desplazamientos largos de combate, eventos de desbloqueo de ataques, ataques combinados/de apoyo y diálogos comprimidos requieren más pruebas visuales. Las últimas frases españolas respetan el espacio de su referencia inglesa, pero eso no elimina las limitaciones originales del renderizado.
 - Algunas mejoras inglesas siguen pendientes por restricciones de espacio; se agradecen las revisiones editoriales y terminológicas adicionales.
-- La recoloración de paletas de P55 es experimental; aún debe comprobarse el gráfico Critical durante el combate.
+- Los gráficos redibujados de Critical, Laplace Wall y apoyo todavía requieren confirmación visual durante sus activaciones en combate. La recoloración de P55 sigue siendo experimental.
 - Los estados de guardado instantáneo pueden no ser compatibles entre compilaciones. Conserva copias de las partidas normales y no sobrescribas tu única partida funcional.
 
 Al reportar un problema, incluye la versión o compilación, el emulador o consola, el capítulo, la ruta, los pilotos o unidades involucrados y los pasos para reproducirlo. Una captura, video corto, partida normal relevante o volcado de error puede ayudar. **No incluyas archivos ROM ni BIOS en los reportes de errores.**
